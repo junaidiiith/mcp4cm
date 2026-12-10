@@ -1,13 +1,26 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp4cm"
+name = "models-dataset-cleanser"
 version = "0.1.0"
 description = "Model cleansing tools for model-driven engineering datasets."
 readme = "README.md"
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Junaid Ali" }]
+keywords = ["model-driven engineering", "UML", "Ecore", "BPMN", "ArchiMate", "dataset cleansing", "duplicate detection"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development",
+]
 dependencies = [
     "Flask>=3.0",
     "networkx>=3.0",
@@ -17,6 +30,11 @@ dependencies = [
     "lingua-language-detector>=2.0,<2.2",
     "tqdm>=4.67.1",
 ]
+
+[project.urls]
+Homepage = "https://github.com/junaidiiith/mcp4cm"
+Repository = "https://github.com/junaidiiith/mcp4cm"
+Issues = "https://github.com/junaidiiith/mcp4cm/issues"
 
 [project.optional-dependencies]
 plot = ["matplotlib>=3.7"]
