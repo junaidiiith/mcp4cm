@@ -7,12 +7,12 @@
 From PyPI:
 
 ```bash
-pip install models-dataset-cleanser
+pip install mcp4cm
 # with the optional ML-based duplicate detectors
-pip install 'models-dataset-cleanser[ml]'
+pip install 'mcp4cm[ml]'
 ```
 
-The import name is `mcp4cm`. From source:
+From source:
 
 ```bash
 python3 -m venv .venv
